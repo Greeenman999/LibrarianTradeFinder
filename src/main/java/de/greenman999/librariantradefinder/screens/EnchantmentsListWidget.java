@@ -32,6 +32,9 @@ public class EnchantmentsListWidget extends AbstractSelectionList<EnchantmentEnt
                         enchantmentEntry.maxPriceField.setValue("64");
                         enchantmentEntry.levelField.setValue(String.valueOf(enchantmentEntry.enchantment.getMaxLevel()));
                         enchantmentEntry.enabled = false;
+                        enchantmentEntry.enchantmentOption.setEnabled(false);
+                        enchantmentEntry.enchantmentOption.setMaxPrice(64);
+                        enchantmentEntry.enchantmentOption.setLevel(enchantmentEntry.enchantment.getMaxLevel());
                     }
                 })
                 .color(0x5FC7C0C0)
